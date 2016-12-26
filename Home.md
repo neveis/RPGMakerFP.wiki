@@ -8,4 +8,6 @@
 
 1.[开始界面](https://github.com/neveis/RPGMakerFP/wiki/1.%E5%BC%80%E5%A7%8B%E7%95%8C%E9%9D%A2)
 
+2.[地图制作](https://github.com/neveis/RPGMakerFP/wiki/2.%E5%9C%B0%E5%9B%BE%E5%88%B6%E4%BD%9C)
+
 [Demo视频](http://www.bilibili.com/video/av5968331/)
