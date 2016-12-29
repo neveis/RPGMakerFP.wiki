@@ -12,4 +12,6 @@
 
 3.[地图场景](https://github.com/neveis/RPGMakerFP/wiki/3.%E5%9C%B0%E5%9B%BE%E5%9C%BA%E6%99%AF)
 
+4.[角色制作](https://github.com/neveis/RPGMakerFP/wiki/4.%E8%A7%92%E8%89%B2%E5%88%B6%E4%BD%9C)
+
 [Demo视频](http://www.bilibili.com/video/av5968331/)
