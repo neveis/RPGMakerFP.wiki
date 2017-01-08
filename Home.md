@@ -14,4 +14,8 @@
 
 4.[角色制作](https://github.com/neveis/RPGMakerFP/wiki/4.%E8%A7%92%E8%89%B2%E5%88%B6%E4%BD%9C)
 
+5.[事件编辑](https://github.com/neveis/RPGMakerFP/wiki/5.%E4%BA%8B%E4%BB%B6%E7%BC%96%E8%BE%91)
+
+6.[游戏道具](https://github.com/neveis/RPGMakerFP/wiki/6.%E6%B8%B8%E6%88%8F%E9%81%93%E5%85%B7)
+
 [Demo视频](http://www.bilibili.com/video/av5968331/)
